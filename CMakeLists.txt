@@ -16,6 +16,7 @@
 #
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
+cmake_minimum_required(VERSION 4.1)
 
 PROJECT(SalomeBootstrap)
 # Common CMake macros
